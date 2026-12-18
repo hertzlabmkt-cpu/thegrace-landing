@@ -4,7 +4,7 @@
  */
 
 // ▼ 여기만 수정하세요 ▼
-const NOTIFY_EMAILS = 'manager@example.com';   // 알림 받을 메일 (여러 명이면 쉼표로: 'a@x.com,b@y.com')
+const NOTIFY_EMAILS = '';   // 알림 받을 메일 (비워두면 시트 주인 계정으로 발송 / 여러 명이면 쉼표로: 'a@x.com,b@y.com')
 const SHEET_NAME    = '상담신청';                // 저장할 시트(탭) 이름. 없으면 자동 생성
 const SHEET_ID      = '';                        // 시트와 분리된(독립) 스크립트일 때만: 시트 주소의 /d/ 와 /edit 사이 값
 // ▲ 여기만 수정하세요 ▲
@@ -34,7 +34,7 @@ function doPost(e) {
     CacheService.getScriptCache().remove('count');
 
     MailApp.sendEmail({
-      to: NOTIFY_EMAILS,
+      to: NOTIFY_EMAILS || Session.getEffectiveUser().getEmail(),
       subject: `[더그레이스 지방분해주사 상담] ${d.name} / ${join_(d.area)}`,
       htmlBody:
         `<h3>새 상담 신청이 들어왔습니다</h3>
