@@ -1,5 +1,7 @@
 # thegrace-landing
 
+> 2026-12-21 페이지를 https://slimdiet.github.io/ (저장소 slimdiet/slimdiet.github.io) 로 옮겼습니다. 페이지 수정은 새 저장소에서 하세요. 이 저장소의 `index.html` 은 새 주소로 넘기는 역할만 합니다.
+
 더그레이스의원 — 지방분해주사(슈퍼시크릿 5.0) 1부위 18만원 메타광고 랜딩페이지
 레퍼런스: darae-landing (다래한방병원 흑자 랜딩) 구조 그대로
 
